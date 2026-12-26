@@ -1,0 +1,1 @@
+export const getAuth=()=>({authStateReady:async()=>{},currentUser:null});export const signInAnonymously=async()=>({user:{uid:"x",isAnonymous:true}});export const signInWithEmailAndPassword=async()=>{};export const signOut=async()=>{};

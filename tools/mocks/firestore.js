@@ -1,0 +1,1 @@
+export const getFirestore=()=>0,collection=()=>0,query=()=>0,orderBy=()=>0,limit=()=>0,where=()=>0,doc=()=>0,addDoc=async()=>{},setDoc=async()=>{},updateDoc=async()=>{},getDoc=async()=>({exists:()=>false}),getDocs=async()=>({docs:[]}),onSnapshot=(q,f)=>{f({docs:[],exists:()=>false,data:()=>({}),metadata:{fromCache:false}});return()=>{}};
