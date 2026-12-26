@@ -11,7 +11,7 @@ export const APPCHECK_KEY="6Ld4o0YuAAAAAPDQdi148zqhJkJe_-LmbeedXvwr";
 export const ADMIN_UID = "P3GmGVsaRFNEWHsURRJLBJSgqzV2";
 
 
-export const VAPID_PUBLIC = "BNvpEzQ_nw80aKaZ6rKOf3y5MVCmarsqfvTbKr1gq0ps48xoTzbzLQ3y0D88eNBqkKjv50Rc0JBdCbpdv0zq470";
+export const VAPID_PUBLIC = "BE_2rWn8IJnpkYpOkQ3u2wQtIaWsDkyasBWIqtiL8286qGDka-YZE3IvdjGcKhakrWlMH3HzwpyNWV6rf8doUeQ";
 
 // تذكير كلمة اليوم (Web Push). false = مخفي.
 export const ENABLE_REMINDER = true;
