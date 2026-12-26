@@ -1,0 +1,19 @@
+name: Daily reminder
+on:
+  schedule:
+    - cron: "7 9 * * *"   # 09:07 UTC = 11:07 بتوقيت فلسطين الشتوي (12:07 صيفي)
+  workflow_dispatch:        # بتقدر تشغّله يدوي من تبويب Actions للتجربة
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save firebase-admin@12 web-push@3
+      - run: node scripts/send-reminders.mjs
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+          VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
+          VAPID_PUBLIC: ${{ secrets.VAPID_PUBLIC }}

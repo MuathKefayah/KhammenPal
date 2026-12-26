@@ -13,5 +13,5 @@ export const ADMIN_UID = "P3GmGVsaRFNEWHsURRJLBJSgqzV2";
 
 export const VAPID_PUBLIC = "BNvpEzQ_nw80aKaZ6rKOf3y5MVCmarsqfvTbKr1gq0ps48xoTzbzLQ3y0D88eNBqkKjv50Rc0JBdCbpdv0zq470";
 
-// تذكير كلمة اليوم شغّال بس على الموقع القديم (Khammen). خلّيه false هون.
-export const ENABLE_REMINDER = false;
+// تذكير كلمة اليوم (Web Push). false = مخفي.
+export const ENABLE_REMINDER = true;
