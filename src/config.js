@@ -15,3 +15,7 @@ export const VAPID_PUBLIC = "BE_2rWn8IJnpkYpOkQ3u2wQtIaWsDkyasBWIqtiL8286qGDka-Y
 
 // تذكير كلمة اليوم (Web Push). false = مخفي.
 export const ENABLE_REMINDER = true;
+
+// إعادة ضبط البيانات المحلية: غيّر الرقم (1 ← 2 ...) وكل لاعب بينمسح تقدّمه المحلي مرة وحدة عند أول فتح.
+// بتنفعك بعد ما تفضّي Firestore عشان ما ترجع النقاط القديمة. الإعدادات (الثيم/اللغة) بتضل.
+export const RESET_EPOCH = 1;
